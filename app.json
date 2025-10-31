@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "prerna",
+    "slug": "prerna",
+    "scheme": "prerna",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/prerna-logo.jpg",
+    "splash": {
+      "image":"", 
+      "backgroundColor": "#F7FAFC"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/prerna-logo.jpg"
+    }
+  }
+}
